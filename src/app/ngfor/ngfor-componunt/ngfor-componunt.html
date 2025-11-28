@@ -1,0 +1,14 @@
+<p>ngfor-componunt works!</p>
+
+<ul>
+ <ul>
+  @for (movie of movies; track $index; let isOdd = $odd) {
+  <li [ngClass]="{ 'odd-row': isOdd, 'even-row': $even }">
+    {{ $index + 1 }}: {{ movie }}
+  </li>
+} @empty {
+  <li class="empty-list">No movies found</li>
+}
+</ul>
+
+</ul>

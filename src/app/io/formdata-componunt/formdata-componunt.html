@@ -1,0 +1,9 @@
+<p>formdata-componunt works!</p>
+
+<form (ngSubmit)="storcarname()">
+    <input type="text" [(ngModel)]="carname" name="carname" id="">
+    <button type="submit">submit</button>
+    <H1>{{carname}}</H1>  <!-- avoid this kind of interpulation . always use property binding-->
+    <P [textContent]="carname"></P><!-- most recomented way to bidning data -->
+
+</form>
